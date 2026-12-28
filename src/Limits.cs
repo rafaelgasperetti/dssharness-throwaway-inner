@@ -11,6 +11,6 @@ public static class Limits
             return low;
         }
 
-        return value > high ? low : value;
+        return value > high ? high : value;
     }
 }
